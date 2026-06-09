@@ -1,0 +1,7 @@
+mysql-connector-python==9.6.0
+pandas==2.3.3
+google-cloud-bigquery==3.40.1
+db-dtypes==1.5.0
+pyarrow==23.0.1
+pandas-gbq==0.34.1
+python-dotenv==1.2.2

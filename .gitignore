@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Sensitive environment variables
+.env
+
+# Google Cloud Service Account credentials
+service_account.json
+
+# VS Code settings (contains local absolute paths)
+.vscode/
+pyrightconfig.json
